@@ -1,0 +1,22 @@
+<!-- AI-genererad index.html för att testa så att våra load balancers fungerar -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CloudFront Demo</title>
+</head>
+<body>
+        <cennter>
+        <h1>CloudFront From S3</h1>
+        <button onclick="fetchApi()">Call the backend</button>
+        <pre id="result"></pre>
+
+    <script>
+        async function fetchApi() {
+            const response = await fetch('/api/');
+            const data = await response.json();
+            document.getElementById('result').textContent = JSON.stringify(data, null, 2);
+        }
+    </script>
+</body>
+</html>
